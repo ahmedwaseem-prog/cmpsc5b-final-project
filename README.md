@@ -17,5 +17,5 @@ In this project I analyze body measurements of 333 penguins from the Palmer Arch
 - Original data collected by Dr. Kristen Gorman and the Palmer Station LTER Program: https://github.com/allisonhorst/palmerpenguins
 
 ## Video
-VIDEO LINK GOES HERE
+([https://youtu.be/fTUPjCrbOOA](url))
 
