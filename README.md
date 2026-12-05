@@ -1,6 +1,6 @@
 # Palmer Penguins: Body Size, Sex, and Species
 
-**Author:** YOUR NAME
+**Author:** Ahmed Waseem
 **Course:** CMPSC 5B, UC Santa Barbara, Fall 2026
 
 ## Project Description
